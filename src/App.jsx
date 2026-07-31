@@ -1,3 +1,11 @@
+/**
+ * @file   src\App.jsx
+ * @author Ewerton
+ * @date   2026-07-30
+ * @desc   [Home do meu site]
+ */
+
+
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
